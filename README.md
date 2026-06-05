@@ -1,7 +1,6 @@
 # Presentación Dual de 2º DAW (Turno Mañana) - Curso 2025/2026
 ## Repositorio de Entrega: Prácticas Duales + Erasmus+ en OBI Service
 
-[![CPIFP Alan Turing](https://img.shields.io/badge/Centro-CPIFP%20Alan%20Turing%20(M%C3%A1laga)-orange)](https://cpifpalanturing.es/)
 [![Alumno](https://img.shields.io/badge/Alumno-Luis%20Villar%20Rold%C3%A1n-brightgreen)](https://github.com/VRLuis)
 
 Este repositorio contiene la documentación, estructura y recursos correspondientes a la evaluación de las estancias de formación dual de **Luis Villar Roldán**, cursando 2º de Desarrollo de Aplicaciones Web (DAW) en el CPIFP Alan Turing durante el período 2025-2026.
